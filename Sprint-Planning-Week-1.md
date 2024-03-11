@@ -20,7 +20,7 @@
 - [ ] **Delano:** Create example project which uses scenarios which we can use for testing our plugin/program. Create a merge-request for reviewing.
 - [ ] **Delano:** Write small report on the chosen example scenario and why it is applicable for this project.
 - [ ] **Rodin:** Create skeleton/prototype for the plugin/program. Create a merge-request for reviewing.
-- [ ] **Aron:** Set up GitHub repository and GitHub project.
+- [x] **Aron:** Set up GitHub repository and GitHub project.
 - [ ] **Aron:** Formulate problem description and communicate it with Luís.
 - [ ] **Aron:** Determine output format/fields of the plugin. Document (`docs/`) and create merge-request for reviewing.
 - [ ] **Aron:** Create tool for viewing/comparing the reports of different plugin runs. Create a merge-request for reviewing.
